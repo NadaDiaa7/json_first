@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <h1 class="display-5 text-center my-3 fw-bold">JSON CRUD</h1>
+    <div class="container col-md-5">
+        <div class="card">
+            <div class="card-body">
+                <div class="row gx-3">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <input id="product_name" type="text" placeholder="product name" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="form-group fw-bold">
+                            <input id="product_category" type="text" placeholder="product category" class="form-control">
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <h5 class="text-center fw-bold">Cost Product</h5>
+                <div class="row " id="cost_inputs">
+                    <div class="col-md-4  my-3">
+                        <div class="form-group fw-bold">
+                            <input id="cost" type="text" placeholder="cost" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-4  my-3">
+                        <div class="form-group fw-bold">
+                            <input id="tax" type="text" placeholder="tax %" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-4  my-3">
+                        <div class="form-group fw-bold">
+                            <input id="profit" type="text" placeholder="profit" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-4 my-3">
+                        <div class="form-group fw-bold">
+                            <input id="discount" type="text" placeholder="discount %" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-4 my-3">
+                        <div class="form-group fw-bold">
+                            <input id="sale_cost" type="text" placeholder="sale cost" readonly class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-4 my-3">
+                        <div class="form-group fw-bold">
+                            <input id="net_profit" type="text" placeholder="net profit" readonly class="form-control">
+                        </div>
+                    </div>
+
+                </div>
+                <hr>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group fw-bold">
+                            <input id="image_URL" type="text" placeholder="image URL" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group fw-bold">
+                            <input id="added_count" type="text" placeholder="added_count" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-6 my-3 mt-2">
+                        <div class="d-grid">
+                            <button id="add_product_btn" class="btn btn-info">add Product</button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 my-3 mt-2">
+                        <div class="d-grid">
+                            <button id="reset_product_btn" class="btn btn-warning">reset Product</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container col-md-6 ">
+        <h2 class="display-5 text-center my-3 fw-bold">LIST ALL PRODUCT</h2>
+        <div class="card">
+            <div id="actions" class="actions">
+                <div class="row my-3 ">
+                    <div class="col-md-6">
+                        <h4>Product Count: <span id="productcount"></span></h4>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-grid">
+                            <div id="delete_all_btn" class="btn btn-danger">Delete All Product</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="empty_product" class="alert alert-danger my-3">NOoo Empty!!!!</div>
+            <table class="table table-dark">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>NAME</th>
+                        <th>category</th>
+                        <th colspan='3' class="text-center">action</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                    <!--                         <tr>
+                            <td>1</td>
+                            <td>A</td>
+                            <td>meal</td>
+                            <td><i class="fa-solid fa-eye text-info"></i></td>
+                            <td><i class="fa-solid fa-pen-to-square text-warning"></i></td>
+                            <td><i class="fa-solid fa-trash text-danger"></i></td>
+                        </tr> -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+  <div id="layout" class="layout none">
+<!--       <div class="modal" tabindex="-1">
+          <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                  <div class="modal-header">
+                      <h5 class="modal-title">Modal title</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <div class="modal-body">
+                      <p>Modal body text goes here.</p>
+                  </div>
+                  <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                      <button type="button" class="btn btn-primary">Save changes</button>
+                  </div>
+              </div>
+          </div>
+      </div> -->
+  </div>
+
+
+
+
+
+
+
+
+
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

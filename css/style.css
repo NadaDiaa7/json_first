@@ -1,0 +1,38 @@
+h1,h2,h3,h4,h5{
+    color: beige;
+
+}
+.container{
+    width: 60%;
+}
+body{
+    background-color: #555;
+}
+.card{
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+}
+.card .card-body{
+    background-color: #222;
+}
+input:read-only{
+    background-color: rgb(79, 79, 79);
+    color: white;
+}
+i{
+    cursor: pointer;
+}
+.none{
+    display: none !important;
+}
+.layout{
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+}
+.modal{
+    display: none;
+}
